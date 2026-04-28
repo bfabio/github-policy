@@ -1,12 +1,12 @@
- publiccodeYmlVersion: "0.2"
- 
- name: ICTU GitHub Policy
- url: "https://github.com/ICTU/github-policy.git"
- softwareVersion: "1.0"    # Optional
- releaseDate: "2022-07-05"
- platforms:
-   - web
- 
+publiccodeYmlVersion: "0"
+
+name: ICTU GitHub Policy
+url: "https://github.com/ICTU/github-policy"
+softwareVersion: "1.0"
+releaseDate: "2022-07-05"
+platforms:
+  - web
+
 categories:
   - collaboration
 
@@ -16,17 +16,17 @@ softwareType: "configurationFiles"
 
 description:
   en:
-    localisedName: github-policy   # Optional
+    localisedName: github-policy
     shortDescription: >
-          How ICTU uses GitHub.
-
+      How ICTU uses GitHub.
     longDescription: >
-          Guidelines that ICTU projects, departments, and employees 
-          should comply with when using GitHub.
-
+      Guidelines that ICTU projects, departments, and employees
+      should comply with when using GitHub. Covers repository naming,
+      branch protection, access control, licensing, and documentation
+      standards for all public and private repositories.
     features:
-       - Guidelines
-       - Examples
+      - Guidelines
+      - Examples
 
 legal:
   license: Apache-2.0
